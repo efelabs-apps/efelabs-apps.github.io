@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 42rem; margin: 0 auto; padding: 1.25rem; color: #e6ecf8; background: #0a1020; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem; margin-bottom: 2rem; }
+.brand { display: flex; align-items: center; gap: .5rem; font-weight: 700; text-decoration: none; color: inherit; }
+.brand img { border-radius: 7px; }
+nav a { margin-right: 1rem; }
+a { color: #6fd8e6; }
+h1, h2 { line-height: 1.25; color: #ffe0a0; }
+hr { margin: 2.5rem 0; border: 0; border-top: 1px solid #2a3a5c; }
+footer { margin-top: 3rem; font-size: .9rem; opacity: .75; }
